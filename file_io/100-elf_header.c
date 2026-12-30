@@ -92,7 +92,8 @@ int main(int argc, char **argv)
 	ssize_t n;
 	int fd;
 
-	if (argc != 2 || (fd = open(argv[1], O_RDONLY)) < 0)
+	fd = argc == 2 ? open(argv[1], O_RDONLY) : -1;
+	if (fd < 0)
 	{
 		dprintf(STDERR_FILENO, "Error: expected one readable file\n");
 		return (98);
