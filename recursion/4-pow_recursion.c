@@ -9,7 +9,7 @@
  *
  * Return: 1 on success, or 0 when the power cannot fit in an int.
  */
-static int checked_power(int x, int y, int *result)
+int checked_power(int x, int y, int *result)
 {
 	int half;
 	long int value;
