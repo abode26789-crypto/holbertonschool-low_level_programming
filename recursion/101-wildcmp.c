@@ -9,7 +9,7 @@
  *
  * Return: 1 if the pattern matches all of the text, otherwise 0.
  */
-static int match_pattern(const char *text, const char *pattern,
+int match_pattern(const char *text, const char *pattern,
 			 const char *star_text, const char *star_tail)
 {
 	if (*pattern == '*')
