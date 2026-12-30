@@ -6,7 +6,7 @@
  *
  * Return: Pointer to the terminator.
  */
-static char *string_end(char *s)
+char *string_end(char *s)
 {
 	if (*s == '\0')
 		return (s);
@@ -21,7 +21,7 @@ static char *string_end(char *s)
  *
  * Return: 1 if the range is a palindrome, otherwise 0.
  */
-static int check_ends(const char *first, const char *end)
+int check_ends(const char *first, const char *end)
 {
 	if (end - first < 2)
 		return (1);
