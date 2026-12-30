@@ -9,7 +9,7 @@
  *
  * Return: Final product, or -1 if it exceeds INT_MAX.
  */
-static int multiply_factors(int factor, int n, int product)
+int multiply_factors(int factor, int n, int product)
 {
 	if (factor > n)
 		return (product);
