@@ -7,7 +7,7 @@
  *
  * Return: 1 if no divisor exists, otherwise 0.
  */
-static int check_divisors(int n, int divisor)
+int check_divisors(int n, int divisor)
 {
 	if (divisor > n / divisor)
 		return (1);
